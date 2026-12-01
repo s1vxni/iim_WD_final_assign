@@ -1,0 +1,6 @@
+{
+  "name": "Mud Cups DLF Newtown",
+  "description": "Official-style coffee shop website for Mud Cups DLF Newtown in Akshayanagar, Bengaluru featuring interactive menu, cart demonstration, gallery, hours, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
